@@ -1,4 +1,4 @@
-package com.diwan.myprofileapp.ui
+package com.diwan.myprofileapp.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.*
